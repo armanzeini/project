@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>سوالات متداول - یوزین وب</title>
+    <meta name="description" content="پاسخ سوالات رایج درباره خدمات طراحی وب، فروشگاه آنلاین و سئو یوزین وب در شیراز">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .gradient-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out;
+        }
+        
+        .faq-content.show {
+            max-height: 200px;
+            transition: max-height 0.3s ease-in;
+            padding: 0 24px 24px 24px;
+        }
+        
+        .faq-item {
+            transition: all 0.3s ease;
+        }
+        
+        .faq-item:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .mobile-menu {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+.mobile-menu.open {
+    transform: translateX(0);
+}
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+    <!-- هدر ساده -->
+     <!-- هدر ساده -->
+   <!-- Header -->
+   <header class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <a href="index.html" class="flex items-center">
+                    <img src="images/yuzinweb.png" alt="یوزین وب" class="h-10 w-auto">
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-reverse space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">خانه</a>
+                <a href="services.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">خدمات</a>
+                <a href="portfolio.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">نمونه کارها</a>
+                <a href="blog.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">وبلاگ</a>
+                <a href="faq.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">سوالات متداول</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">درباره ما</a>
+                <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">تماس با ما</a>
+            </nav>
+
+            <!-- CTA Button & Mobile Menu Button -->
+            <div class="flex items-center space-x-reverse space-x-4">
+                <!-- CTA Button -->
+                <a href="contact.html" class="hidden md:inline-flex bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg">
+                    مشاوره رایگان
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden hamburger flex flex-col justify-center items-center w-8 h-8 space-y-1">
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden fixed top-0 right-0 w-80 h-full bg-white shadow-2xl z-50">
+        <div class="p-6">
+            <!-- Mobile Menu Header -->
+            <div class="flex items-center justify-between mb-8">
+                <img src="images/yuzinweb.png" alt="یوزین وب" class="h-8 w-auto">
+                <button id="close-menu" class="text-gray-500 hover:text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation Links -->
+            <nav class="space-y-4">
+                <a href="index.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    🏠 خانه
+                </a>
+                <a href="services.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    ⚙️ خدمات
+                </a>
+                <a href="portfolio.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    💼 نمونه کارها
+                </a>
+                <a href="blog.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    📝 وبلاگ
+                </a>
+                <a href="faq.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    ❓ سوالات متداول
+                </a>
+                <a href="about.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    👥 درباره ما
+                </a>
+                <a href="contact.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    📞 تماس با ما
+                </a>
+            </nav>
+
+            <!-- Mobile CTA Button -->
+            <div class="mt-8">
+                <a href="contact.html" class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center px-6 py-3 rounded-lg font-medium transition-colors duration-200 shadow-md">
+                    مشاوره رایگان
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-overlay" class="hidden md:hidden fixed inset-0 bg-black bg-opacity-50 z-40"></div>
+</header>
+
+
+
+<script>
+    // Mobile menu functionality
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileOverlay = document.getElementById('mobile-overlay');
+    const closeMenuButton = document.getElementById('close-menu');
+
+    function openMobileMenu() {
+        mobileMenu.classList.add('open');
+        mobileOverlay.classList.remove('hidden');
+        mobileMenuButton.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+        mobileMenu.classList.remove('open');
+        mobileOverlay.classList.add('hidden');
+        mobileMenuButton.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+
+    mobileMenuButton.addEventListener('click', openMobileMenu);
+    closeMenuButton.addEventListener('click', closeMobileMenu);
+    mobileOverlay.addEventListener('click', closeMobileMenu);
+
+    // Close menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Close menu on escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeMobileMenu();
+        }
+    });
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bfbe5537462f67',t:'MTc1NDY2Mzc2MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+
+    <!-- Main Content -->
+    <main>
+        <!-- صفحه سوالات متداول -->
+        <div id="faq" class="page">
+            <section class="py-20">
+                <div class="container mx-auto px-6">
+                    <div class="text-center mb-16">
+                        <h1 class="text-5xl font-bold text-gray-900 mb-6">سوالات متداول</h1>
+                        <p class="text-xl text-gray-600 max-w-3xl mx-auto">پاسخ سوالات رایج درباره خدمات طراحی وب یوزین وب</p>
+                    </div>
+
+                    <div class="max-w-4xl mx-auto">
+                        <div class="space-y-6">
+                            <!-- سوال ۱ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(1)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">مدت زمان طراحی وب‌سایت چقدر است؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-1" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-1" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">مدت زمان طراحی بستگی به پیچیدگی پروژه دارد. وب‌سایت‌های ساده ۱-۲ هفته، فروشگاه‌های آنلاین ۳-۴ هفته و پروژه‌های پیچیده ۶-۸ هفته زمان می‌برند. ما همیشه تایم‌لاین دقیق را قبل از شروع کار اعلام می‌کنیم.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۲ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(2)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">هزینه طراحی وب‌سایت چقدر است؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-2" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">هزینه بر اساس نوع پروژه متفاوت است. پکیج پایه از ۳ میلیون، برنزی از ۶ میلیون، نقره‌ای ۱۲ میلیون، طلایی از ۲۵ میلیون و الماس از ۴۰ میلیون تومان شروع می‌شود. همه پکیج‌ها (به جز پایه) امکان پرداخت اقساطی دارند.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۳ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(3)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">آیا وب‌سایت من ریسپانسیو خواهد بود؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-3" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بله، تمام وب‌سایت‌هایی که ما طراحی می‌کنیم کاملاً ریسپانسیو هستند و روی تمام دستگاه‌ها (موبایل، تبلت، دسکتاپ) به بهترین شکل نمایش داده می‌شوند. این یکی از استانداردهای اصلی کار ما محسوب می‌شود.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۴ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(4)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">پس از تحویل وب‌سایت، چه پشتیبانی‌ای دریافت می‌کنم؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-4" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بسته به پکیج انتخابی، پشتیبانی ۳ ماهه تا ۱ ساله دریافت می‌کنید. این شامل رفع اشکالات فنی، آپدیت‌های امنیتی، پاسخگویی به سوالات و راهنمایی استفاده از پنل مدیریت است. پس از اتمام دوره، می‌توانید قرارداد پشتیبانی را تمدید کنید.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۵ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(5)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">آیا می‌توانم محتوای وب‌سایتم را خودم تغییر دهم؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-5" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بله، تمام وب‌سایت‌ها با پنل مدیریت ساده و کاربرپسند تحویل داده می‌شوند. شما می‌توانید متن‌ها، تصاویر، محصولات و اخبار را به راحتی تغییر دهید. همچنین آموزش کامل استفاده از پنل را نیز ارائه می‌دهیم.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۶ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(6)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">هاست و دامنه در قیمت شامل است؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-6" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">هاست و دامنه سال اول در پکیج‌های نقره‌ای به بالا رایگان است. برای پکیج‌های پایه و برنزی، هزینه هاست و دامنه جداگانه محاسبه می‌شود. ما بهترین سرویس‌دهندگان هاست ایرانی را برای شما انتخاب می‌کنیم.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۷ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(7)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">آیا وب‌سایت من در گوگل دیده می‌شود؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-7" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-7" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بله، تمام وب‌سایت‌ها با تکنیک‌های سئو پایه طراحی می‌شوند. در پکیج‌های بالاتر، سئو پیشرفته و بهینه‌سازی کامل برای موتورهای جستجو انجام می‌شود. همچنین وب‌سایت شما در گوگل، بینگ و سایر موتورهای جستجو ثبت می‌شود.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۸ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(8)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">امکان پرداخت اقساطی وجود دارد؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-8" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بله، تمام پکیج‌ها به جز پکیج پایه امکان پرداخت اقساطی دارند. پکیج برنزی و نقره‌ای ۲ قسط، طلایی ۴ قسط و الماس ۶ قسط. معمولاً ۵۰٪ در ابتدای کار و مابقی در زمان تحویل پرداخت می‌شود.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۹ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(9)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">آیا فروشگاه آنلاین من درگاه پرداخت دارد؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-9" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-9" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">بله، تمام فروشگاه‌های آنلاین با درگاه‌های پرداخت معتبر ایرانی مثل زرین‌پال، پی‌دات‌آی‌آر، پارسیان و ملت تجهیز می‌شوند. همچنین امکان پرداخت نقدی در محل نیز فراهم است. تمام تراکنش‌ها کاملاً امن و رمزنگاری شده هستند.</p>
+                                </div>
+                            </div>
+
+                            <!-- سوال ۱۰ -->
+                            <div class="faq-item bg-white rounded-2xl shadow-lg overflow-hidden">
+                                <button onclick="toggleFAQ(10)" class="w-full p-6 text-right flex justify-between items-center hover:bg-gray-50 transition-colors">
+                                    <h3 class="text-xl font-bold text-gray-900">چگونه می‌توانم پروژه‌ام را شروع کنم؟</h3>
+                                    <svg class="w-6 h-6 text-gray-500 transform transition-transform faq-icon-10" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path>
+                                    </svg>
+                                </button>
+                                <div id="faq-10" class="faq-content">
+                                    <p class="text-gray-600 leading-relaxed">کافی است با ما تماس بگیرید یا فرم مشاوره رایگان را پر کنید. کارشناسان ما نیازهای شما را بررسی کرده و بهترین پکیج را پیشنهاد می‌دهند. پس از تأیید، قرارداد امضا شده و کار شروع می‌شود. تمام مراحل کار به صورت شفاف و مرحله‌ای انجام می‌شود.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                   <!-- فراخوان عمل -->
+        <section class="py-20 gradient-primary">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-4xl font-bold text-white mb-6">آماده شروع هستید؟</h2>
+                <p class="text-xl text-white opacity-90 mb-8 max-w-2xl mx-auto">
+                    همین امروز با ما تماس بگیرید و مشاوره رایگان دریافت کنید
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button onclick="showPage('contact')" class="bg-white text-blue-600 px-8 py-4 rounded-xl font-bold text-lg hover:shadow-xl transition-all">
+                        مشاوره رایگان
+                    </button>
+                    <a href="tel:09385835337" class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-blue-600 transition-all">
+                        تماس فوری: ۰۹۳۸۵۸۳۵۳۳۷
+                    </a>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    </main>
+
+    <!-- Footer -->
+     <!-- فوتر ساده -->
+     <!-- Footer روشن و جذاب -->
+    <footer class="bg-gradient-to-br from-blue-50 to-purple-50 py-16">
+        <div class="container mx-auto px-6">
+            <!-- بخش اصلی فوتر -->
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <!-- لوگو و معرفی -->
+                <div class="md:col-span-2">
+                    <div class="flex items-center space-x-4 space-x-reverse mb-6">
+                        <div class="w-16 h-16 gradient-primary rounded-2xl flex items-center justify-center">
+                            <span class="text-white font-bold text-2xl">یو</span>
+                        </div>
+                        <div>
+                            <h3 class="text-3xl font-bold text-gray-900">یوزین وب</h3>
+                            <p class="text-gray-600 text-lg">طراحی سایت در شیراز</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 leading-relaxed text-lg mb-6">
+                        با چندین سال تجربه در طراحی و توسعه وب‌سایت، یوزین وب بهترین خدمات دیجیتال را در شیراز ارائه می‌دهد. ما با عشق و دقت، رویاهای دیجیتال شما را به واقعیت تبدیل می‌کنیم.
+                    </p>
+                    <!-- شبکه‌های اجتماعی -->
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="https://instagram.com/yuzinweb" target="_blank" class="w-12 h-12 bg-gradient-to-br from-pink-400 to-purple-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="tel:09385835337" class="w-12 h-12 bg-gradient-to-br from-green-400 to-blue-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </a>
+                        <a href="mailto:info@yuzinweb.com" class="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- خدمات -->
+                <div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-6">خدمات ما</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                            <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                            <span>طراحی وب‌سایت</span>
+                        </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                            <span class="w-2 h-2 bg-green-600 rounded-full"></span>
+                            <span>فروشگاه آنلاین</span>
+                        </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                            <span class="w-2 h-2 bg-purple-600 rounded-full"></span>
+                            <span>سئو و بهینه‌سازی</span>
+                        </a></li>
+                        <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                            <span class="w-2 h-2 bg-orange-600 rounded-full"></span>
+                            <span>پشتیبانی و نگهداری</span>
+                        </a></li>
+                    </ul>
+                </div>
+
+                <!-- تماس سریع -->
+                <div>
+                    <h4 class="text-xl font-bold text-gray-900 mb-6">تماس سریع</h4>
+                    <div class="space-y-4">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">تماس مستقیم</p>
+                                <a href="tel:09385835337" class="text-gray-900 font-bold hover:text-blue-600 transition-colors">۰۹۳۸-۵۸۳-۵۳۳۷</a>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">آدرس دفتر</p>
+                                <p class="text-gray-900 font-medium">شیراز،  آزادگان </p>
+                            </div>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                                <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                </svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-gray-600">ساعات کاری</p>
+                                <p class="text-gray-900 font-medium">شنبه تا پنج‌شنبه ۹-۱۸</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- خط جداکننده -->
+            <div class="border-t border-gray-200 pt-8">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-600 mb-4 md:mb-0">
+                        &copy; ۱۴۰۳ یوزین وب. تمامی حقوق محفوظ است.
+                    </p>
+                    <div class="flex space-x-6 space-x-reverse text-sm">
+                        <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">حریم خصوصی</a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">شرایط استفاده</a>
+                        <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">سیاست کوکی</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- پیام انگیزشی -->
+            <div class="text-center mt-8 p-6 bg-white rounded-2xl shadow-lg">
+                <p class="text-gray-700 text-lg">
+                    <span class="text-2xl">💡</span>
+                    <strong class="text-blue-600">ایده‌ای دارید؟</strong> 
+                    ما آن را به واقعیت تبدیل می‌کنیم!
+                    <a href="tel:09385835337" class="text-blue-600 font-bold hover:underline mr-2">همین الان تماس بگیرید</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        function toggleFAQ(id) {
+            const content = document.getElementById(`faq-${id}`);
+            const icon = document.querySelector(`.faq-icon-${id}`);
+            
+            // Close all other FAQs
+            for (let i = 1; i <= 10; i++) {
+                if (i !== id) {
+                    const otherContent = document.getElementById(`faq-${i}`);
+                    const otherIcon = document.querySelector(`.faq-icon-${i}`);
+                    otherContent.classList.remove('show');
+                    otherIcon.style.transform = 'rotate(0deg)';
+                }
+            }
+            
+            // Toggle current FAQ
+            if (content.classList.contains('show')) {
+                content.classList.remove('show');
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                content.classList.add('show');
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all FAQ items
+        document.querySelectorAll('.faq-item').forEach(item => {
+            item.style.opacity = '0';
+            item.style.transform = 'translateY(30px)';
+            item.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+            observer.observe(item);
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bf258c54360925',t:'MTc1NDY1NzUwMi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const menuButton = document.getElementById("mobile-menu-button");
+        const closeMenuButton = document.getElementById("close-menu");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const overlay = document.getElementById("mobile-overlay");
+    
+        // باز کردن منو
+        menuButton.addEventListener("click", function () {
+            mobileMenu.classList.add("open");
+            overlay.classList.remove("hidden");
+        });
+    
+        // بستن منو با دکمه X
+        closeMenuButton.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
+            overlay.classList.add("hidden");
+        });
+    
+        // بستن منو با کلیک روی بک‌گراند تاریک
+        overlay.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
+            overlay.classList.add("hidden");
+        });
+    });
+    </script>
+    </body>
+</html>

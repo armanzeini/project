@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طراح سایت در شیراز | یوزین وب - بهترین طراح وبسایت شیراز با ۳ سال تجربه طلایی</title>
+    <meta name="description" content="طراح سایت حرفه‌ای در شیراز | یوزین وب با ۳ سال تجربه طلایی، کدنویسی دستی و طراحی اختصاصی. بهتر از طراحان ۱۰ ساله وردپرسی! سئو رایگان + پشتیبانی مادام‌العمر">
+    <meta name="keywords" content="طراح سایت شیراز, طراح وبسایت شیراز, طراحی سایت شیراز, یوزین وب, طراح سایت حرفه ای شیراز, کدنویسی دستی, طراح سایت اختصاصی, بهترین طراح سایت شیراز">
+    <meta name="author" content="یوزین وب - طراح سایت شیراز">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="طراح سایت در شیراز | یوزین وب - بهترین طراح وبسایت شیراز">
+    <meta property="og:description" content="طراح سایت حرفه‌ای در شیراز با کدنویسی دستی و طراحی اختصاصی. ۳ سال تجربه طلایی بهتر از ۱۰ سال تجربه معمولی!">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yousinweb.com">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebDesignService",
+        "name": "یوزین وب - طراح سایت شیراز",
+        "description": "طراح سایت حرفه‌ای در شیراز با کدنویسی دستی",
+        "url": "https://yousinweb.com",
+        "telephone": "+98-71-32123456",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "شیراز",
+            "addressCountry": "ایران"
+        },
+        "areaServed": "شیراز",
+        "serviceType": "طراحی وبسایت"
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'vazir': ['Vazir', 'sans-serif']
+                    },
+                    colors: {
+                        'primary': '#1e40af',
+                        'secondary': '#7c3aed',
+                        'accent': '#059669',
+                        'gold': '#f59e0b'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazir:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Vazir', sans-serif; }
+        .hero-gradient { background: linear-gradient(135deg, #1e40af 0%, #7c3aed 50%, #f59e0b 100%); }
+        .service-card:hover { transform: translateY(-10px); }
+        .feature-icon { transition: all 0.3s ease; }
+        .feature-icon:hover { transform: scale(1.1) rotate(5deg); }
+        .fade-in { opacity: 0; transform: translateY(30px); animation: fadeIn 0.8s ease forwards; }
+        @keyframes fadeIn { to { opacity: 1; transform: translateY(0); } }
+        .pulse-button { animation: pulse 2s infinite; }
+        @keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.05); } }
+        .floating { animation: floating 3s ease-in-out infinite; }
+        @keyframes floating { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        .gold-shine { background: linear-gradient(45deg, #f59e0b, #fbbf24, #f59e0b); background-size: 200% 200%; animation: shine 2s ease-in-out infinite; }
+        @keyframes shine { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
+        .text-shadow { text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }   .mobile-menu {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+ .glass-header {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+            transform: translateY(-2px);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            right: 50%;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+            right: 0;
+        }
+        
+        .consultation-btn {
+            background: linear-gradient(135deg, #10b981, #059669);
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .consultation-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, #059669, #047857);
+        }
+        
+        .logo-container {
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-container:hover {
+            transform: scale(1.05);
+        }
+        
+        .mobile-menu {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* Demo content for background blur effect */
+        .demo-content {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            position: relative;
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- Header -->
+    <!-- Glass Header -->
+    <header class="glass-header fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="logo-container">
+                    <img src="images/yuzinweb.png" alt="یوزین وب" class="h-16 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8 space-x-reverse">
+                    <a href="index.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">خانه</a>
+                    <a href="services.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">خدمات</a>
+                    <a href="portfolio.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">نمونه کارها</a>
+                    <a href="blog.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">وبلاگ</a>
+                    <a href="faq.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">سوالات متداول</a>
+                    <a href="about.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">درباره ما</a>
+                    <a href="contact.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">تماس با ما</a>
+                </nav>
+                
+                <!-- Consultation Button -->
+                <div class="hidden lg:block">
+                    <a href="tel:09385835337" class="consultation-btn text-white px-6 py-3 rounded-full font-semibold inline-flex items-center space-x-2 space-x-reverse">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                        <span>مشاوره رایگان</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-800 hover:text-blue-600 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu lg:hidden mt-4 p-4 rounded-2xl hidden">
+                <nav class="flex flex-col space-y-3">
+                    <a href="index.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">خانه</a>
+                    <a href="services.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">خدمات</a>
+                    <a href="portfolio.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">نمونه کارها</a>
+                    <a href="blog.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">وبلاگ</a>
+                    <a href="faq.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">سوالات متداول</a>
+                    <a href="about.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">درباره ما</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">تماس با ما</a>
+                    <a href="tel:09385835337" class="consultation-btn text-white px-4 py-3 rounded-full font-semibold inline-flex items-center justify-center space-x-2 space-x-reverse mt-3">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                        <span>مشاوره رایگان</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+    
+    
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        document.addEventListener('click', (e) => {
+            if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    
+    // Close mobile menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+            mobileMenu.classList.add('hidden');
+        }
+    });
+    
+    // Smooth scroll for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+</script>
+    <script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bfbe5537462f67',t:'MTc1NDY2Mzc2MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+    
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient py-20 px-4 text-white relative overflow-hidden">
+        <div class="absolute inset-0 bg-black opacity-20"></div>
+        <div class="container mx-auto text-center relative z-10">
+            <div class="floating mb-8">
+                <div class="w-24 h-24 gold-shine rounded-full flex items-center justify-center mx-auto mb-4">
+                    <i class="fas fa-trophy text-4xl text-white"></i>
+                </div>
+            </div>
+            <h2 class="text-4xl md:text-7xl font-bold mb-6 fade-in text-shadow">
+                بهترین <span class="text-yellow-300">طراح سایت</span> در شیراز
+            </h2>
+            <h3 class="text-2xl md:text-4xl font-bold mb-4 fade-in text-yellow-200">
+                یوزین وب - ۳ سال تجربه طلایی
+            </h3>
+            <p class="text-xl md:text-2xl mb-8 max-w-4xl mx-auto fade-in opacity-90 leading-relaxed">
+                <strong>طراح سایت حرفه‌ای در شیراز</strong> با کدنویسی دستی و طراحی اختصاصی<br>
+                چرا ۳ سال تجربه ما بهتر از ۱۰ سال تجربه بقیه است؟<br>
+                <span class="text-yellow-300 font-bold">کدنویسی دستی + طراحی اختصاصی + سئو رایگان</span>
+            </p>
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 md:space-x-reverse fade-in">
+                <a href="contact.html" class="pulse-button bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-10 py-4 rounded-full font-bold text-xl transition-all transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-rocket ml-2"></i>
+                    شروع پروژه رویایی
+                </a>
+                <a href="services.html" class="border-3 border-yellow-300 text-yellow-300 px-10 py-4 rounded-full font-bold text-xl hover:bg-yellow-300 hover:text-gray-900 transition-all">
+                    <i class="fas fa-star ml-2"></i>
+                    مشاهده پکیج‌ها
+                </a>
+            </div>
+            
+            <!-- Trust Indicators -->
+            <div class="mt-12 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300">۵۰+</div>
+                    <div class="text-sm opacity-90">پروژه موفق</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300">۱۰۰%</div>
+                    <div class="text-sm opacity-90">رضایت مشتری</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300">۲۴/۷</div>
+                    <div class="text-sm opacity-90">پشتیبانی</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300">۳</div>
+                    <div class="text-sm opacity-90">سال تجربه طلایی</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating Elements -->
+        <div class="absolute top-20 left-10 text-yellow-300 opacity-30">
+            <i class="fas fa-code text-5xl floating" style="animation-delay: 0.5s;"></i>
+        </div>
+        <div class="absolute bottom-20 right-10 text-yellow-300 opacity-30">
+            <i class="fas fa-crown text-4xl floating" style="animation-delay: 1s;"></i>
+        </div>
+        <div class="absolute top-1/2 left-20 text-yellow-300 opacity-20">
+            <i class="fas fa-star text-3xl floating" style="animation-delay: 1.5s;"></i>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                    چرا یوزین وب بهترین <span class="text-blue-600">طراح سایت شیراز</span> است؟
+                </h3>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto leading-relaxed">
+                    در دنیای طراحی وبسایت، تجربه فقط به سال‌ها اندازه‌گیری نمی‌شود. کیفیت، نوآوری و تخصص مهم‌تر است. 
+                    <strong>یوزین وب</strong> با ۳ سال تجربه طلایی، استانداردهای جدیدی در طراحی سایت شیراز تعریف کرده است.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+                <div>
+                    <h4 class="text-3xl font-bold text-gray-800 mb-6">
+                        ۳ سال تجربه طلایی > ۱۰ سال تجربه معمولی
+                    </h4>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-12 h-12 bg-gradient-to-br from-gold to-yellow-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-code text-white text-lg"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xl font-bold text-gray-800 mb-2">کدنویسی دستی و اختصاصی</h5>
+                                <p class="text-gray-600">
+                                    برخلاف طراحان وردپرسی که از قالب‌های آماده استفاده می‌کنند، ما هر خط کد را دستی و اختصاصی می‌نویسیم. 
+                                    این یعنی سایت شما منحصر به فرد، سریع و بدون باگ خواهد بود.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-rocket text-white text-lg"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xl font-bold text-gray-800 mb-2">تکنولوژی‌های مدرن</h5>
+                                <p class="text-gray-600">
+                                    استفاده از جدیدترین تکنولوژی‌های وب، بهینه‌سازی پیشرفته و طراحی ریسپانسیو که در تمام دستگاه‌ها عالی کار می‌کند.
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-4 space-x-reverse">
+                            <div class="w-12 h-12 bg-gradient-to-br from-green-500 to-emerald-600 rounded-full flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-search text-white text-lg"></i>
+                            </div>
+                            <div>
+                                <h5 class="text-xl font-bold text-gray-800 mb-2">سئو داخلی قدرتمند</h5>
+                                <p class="text-gray-600">
+                                    هر سایتی که طراحی می‌کنیم، از ابتدا برای موتورهای جستجو بهینه‌سازی می‌شود. 
+                                    این کار باعث می‌شود سایت شما سریع‌تر در گوگل رتبه بگیرد.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 gold-shine rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-trophy text-3xl text-white"></i>
+                        </div>
+                        <h5 class="text-2xl font-bold text-gray-800">مقایسه یوزین وب با سایر طراحان</h5>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-4 bg-white rounded-lg shadow-sm">
+                            <span class="font-medium text-gray-700">کدنویسی دستی</span>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <span class="text-green-600 font-bold">یوزین وب ✓</span>
+                                <span class="text-red-500">بقیه ✗</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white rounded-lg shadow-sm">
+                            <span class="font-medium text-gray-700">طراحی اختصاصی</span>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <span class="text-green-600 font-bold">یوزین وب ✓</span>
+                                <span class="text-red-500">بقیه ✗</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white rounded-lg shadow-sm">
+                            <span class="font-medium text-gray-700">بدون باگ</span>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <span class="text-green-600 font-bold">یوزین وب ✓</span>
+                                <span class="text-red-500">وردپرس ✗</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white rounded-lg shadow-sm">
+                            <span class="font-medium text-gray-700">سرعت بالا</span>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <span class="text-green-600 font-bold">یوزین وب ✓</span>
+                                <span class="text-red-500">وردپرس ✗</span>
+                            </div>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white rounded-lg shadow-sm">
+                            <span class="font-medium text-gray-700">سئو رایگان</span>
+                            <div class="flex space-x-2 space-x-reverse">
+                                <span class="text-green-600 font-bold">یوزین وب ✓</span>
+                                <span class="text-red-500">بقیه ✗</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Preview -->
+    <section class="py-20 px-4 bg-gradient-to-br from-gray-50 to-blue-50">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                    خدمات <span class="text-blue-600">طراح سایت</span> یوزین وب در شیراز
+                </h3>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    از طراحی ساده تا پیچیده‌ترین پروژه‌های وب، ما همه چیز را با کیفیت بالا ارائه می‌دهیم
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl border-t-4 border-blue-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-shopping-cart text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-4">فروشگاه اینترنتی</h4>
+                    <p class="text-gray-600 mb-6">
+                        طراحی فروشگاه اینترنتی حرفه‌ای با کدنویسی دستی، درگاه پرداخت امن و مدیریت کامل محصولات
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>طراحی اختصاصی و منحصر به فرد</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>درگاه پرداخت امن</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>پنل مدیریت قدرتمند</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>سئو داخلی کامل</li>
+                    </ul>
+                    <div class="text-center">
+                       
+                    </div>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl border-t-4 border-green-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-green-500 to-emerald-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-building text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-4">سایت شرکتی</h4>
+                    <p class="text-gray-600 mb-6">
+                        طراحی سایت شرکتی مدرن و حرفه‌ای که اعتبار برند شما را چندین برابر افزایش می‌دهد
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>طراحی مدرن و جذاب</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>معرفی کامل خدمات</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>فرم تماس پیشرفته</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>بهینه‌سازی سئو</li>
+                    </ul>
+                    <div class="text-center">
+                       
+                    </div>
+                </div>
+
+                <div class="service-card bg-white rounded-2xl shadow-xl p-8 transition-all duration-300 hover:shadow-2xl border-t-4 border-purple-500">
+                    <div class="w-16 h-16 bg-gradient-to-br from-purple-500 to-violet-600 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-gray-800 mb-4">سایت شخصی</h4>
+                    <p class="text-gray-600 mb-6">
+                        طراحی سایت شخصی و رزومه آنلاین برای فریلنسرها، هنرمندان و متخصصان
+                    </p>
+                    <ul class="text-sm text-gray-600 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>نمایش نمونه کارها</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>رزومه تعاملی</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>وبلاگ شخصی</li>
+                        <li><i class="fas fa-check text-green-500 ml-2"></i>فرم تماس</li>
+                    </ul>
+                    <div class="text-center">
+                       
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="services.html" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-12 py-4 rounded-full font-bold text-xl transition-all transform hover:scale-105 shadow-xl">
+                    <i class="fas fa-arrow-left ml-2"></i>
+                    مشاهده تمام خدمات و پکیج‌ها
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Hand Coding Section -->
+    <section class="py-20 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                    چرا <span class="text-red-600">کدنویسی دستی</span> بهتر از وردپرس است؟
+                </h3>
+                <p class="text-xl text-gray-600 max-w-4xl mx-auto">
+                    بسیاری از طراحان از وردپرس و قالب‌های آماده استفاده می‌کنند، اما یوزین وب متفاوت است
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <!-- WordPress Problems -->
+                <div class="bg-gradient-to-br from-red-50 to-pink-50 rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-times text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-red-600">مشکلات طراحان وردپرسی</h4>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">پر از باگ و خطا</h5>
+                                <p class="text-gray-600 text-sm">قالب‌های آماده اغلب دارای باگ‌های پنهان هستند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">سرعت پایین</h5>
+                                <p class="text-gray-600 text-sm">کدهای اضافی باعث کندی سایت می‌شوند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">امنیت پایین</h5>
+                                <p class="text-gray-600 text-sm">آسیب‌پذیری‌های امنیتی زیاد</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">شبیه به هم</h5>
+                                <p class="text-gray-600 text-sm">استفاده از قالب‌های تکراری</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">محدودیت در تغییرات</h5>
+                                <p class="text-gray-600 text-sm">امکان سفارشی‌سازی محدود</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Hand Coding Benefits -->
+                <div class="bg-gradient-to-br from-green-50 to-emerald-50 rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-check text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-green-600">مزایای کدنویسی دستی یوزین وب</h4>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">کاملاً بدون باگ</h5>
+                                <p class="text-gray-600 text-sm">هر خط کد تست شده و بهینه‌سازی شده</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">سرعت فوق‌العاده</h5>
+                                <p class="text-gray-600 text-sm">کد تمیز و بهینه برای بهترین عملکرد</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">امنیت بالا</h5>
+                                <p class="text-gray-600 text-sm">کدنویسی امن بدون آسیب‌پذیری</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">طراحی منحصر به فرد</h5>
+                                <p class="text-gray-600 text-sm">هر سایت کاملاً اختصاصی و یکتا</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-500 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-gray-800">انعطاف‌پذیری کامل</h5>
+                                <p class="text-gray-600 text-sm">امکان اعمال هر تغییری در آینده</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEO Section -->
+    <section class="py-20 px-4 bg-gradient-to-br from-blue-900 to-purple-900 text-white">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-5xl font-bold mb-6 text-shadow">
+                    سئو رایگان با هر سایت
+                </h3>
+                <p class="text-xl opacity-90 max-w-3xl mx-auto">
+                    یکی از مزایای منحصر به فرد یوزین وب، ارائه سئو کامل و رایگان با هر پروژه طراحی سایت است
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-search text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">سئو داخلی</h4>
+                    <p class="opacity-90">
+                        بهینه‌سازی کامل کدها، تگ‌ها، و ساختار سایت برای موتورهای جستجو
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-tachometer-alt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">بهینه‌سازی سرعت</h4>
+                    <p class="opacity-90">
+                        کدنویسی بهینه برای حداکثر سرعت بارگذاری و بهبود رتبه در گوگل
+                    </p>
+                </div>
+                
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-purple-500 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-mobile-alt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold mb-4">موبایل فرندلی</h4>
+                    <p class="opacity-90">
+                        طراحی کاملاً ریسپانسیو که در گوگل امتیاز بالایی کسب می‌کند
+                    </p>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <div class="bg-white bg-opacity-10 rounded-2xl p-8 max-w-2xl mx-auto">
+                    <h4 class="text-2xl font-bold mb-4">نتیجه سئو یوزین وب</h4>
+                    <p class="text-lg mb-6">
+                        سایت‌هایی که ما طراحی می‌کنیم، معمولاً ظرف ۳ ماه در صفحه اول گوگل قرار می‌گیرند
+                    </p>
+                    <div class="text-4xl font-bold text-yellow-300">
+                        ۹۰% مشتریان ما در صفحه اول گوگل
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 bg-white">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h3 class="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
+                        درباره یوزین وب<br>
+                        <span class="text-blue-600">طراح سایت شیراز</span>
+                    </h3>
+                    <p class="text-lg text-gray-600 mb-6 leading-relaxed">
+                        یوزین وب در سال ۱۴۰۰ با هدف ارائه بهترین خدمات طراحی سایت در شیراز تأسیس شد. 
+                        ما معتقدیم که کیفیت مهم‌تر از کمیت است و همین باعث شده تا در عرض ۳ سال، 
+                        به یکی از معتبرترین طراحان سایت در شیراز تبدیل شویم.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-blue-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">۳ سال تجربه طلایی در طراحی سایت</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-green-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">۵۰+ پروژه موفق در شیراز</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-purple-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">تخصص در کدنویسی دستی و اختصاصی</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-yellow-600"></i>
+                            </div>
+                            <span class="text-gray-700 font-medium">۱۰۰% رضایت مشتریان</span>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="inline-block bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105">
+                        شروع همکاری با ما
+                    </a>
+                </div>
+                
+                <div class="text-center">
+                    <div class="bg-gradient-to-br from-blue-50 to-purple-50 rounded-3xl p-12">
+                        <div class="w-32 h-32 gold-shine rounded-full flex items-center justify-center mx-auto mb-8">
+                            <i class="fas fa-award text-5xl text-white"></i>
+                        </div>
+                        <h4 class="text-3xl font-bold text-gray-800 mb-4">چرا یوزین وب؟</h4>
+                        <div class="space-y-6">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-blue-600">۳</div>
+                                <div class="text-gray-600">سال تجربه طلایی</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-green-600">۵۰+</div>
+                                <div class="text-gray-600">پروژه موفق</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-purple-600">۲۴/۷</div>
+                                <div class="text-gray-600">پشتیبانی</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-gradient-to-r from-blue-600 via-purple-600 to-pink-600 text-white">
+        <div class="container mx-auto text-center">
+            <h3 class="text-4xl md:text-6xl font-bold mb-6 text-shadow">
+                آماده شروع پروژه رویایی‌تان هستید؟
+            </h3>
+            <p class="text-xl md:text-2xl mb-8 opacity-90 max-w-3xl mx-auto">
+                همین حالا با بهترین طراح سایت شیراز تماس بگیرید و سایت رویایی‌تان را با کدنویسی دستی و طراحی اختصاصی دریافت کنید
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 md:space-x-reverse mb-12">
+                <a href="contact.html" class="pulse-button bg-yellow-500 hover:bg-yellow-600 text-gray-900 px-12 py-5 rounded-full font-bold text-2xl transition-all transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-phone ml-2"></i>
+                    تماس فوری
+                </a>
+                <a href="services.html" class="border-3 border-yellow-300 text-yellow-300 px-12 py-5 rounded-full font-bold text-2xl hover:bg-yellow-300 hover:text-gray-900 transition-all">
+                    <i class="fas fa-eye ml-2"></i>
+                    مشاهده پکیج‌ها
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300 mb-2">مشاوره رایگان</div>
+                    <div class="opacity-90">بدون هیچ تعهدی</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300 mb-2">سئو رایگان</div>
+                    <div class="opacity-90">با هر پروژه</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-3xl font-bold text-yellow-300 mb-2">پشتیبانی مادام‌العمر</div>
+                    <div class="opacity-90">۲۴ ساعته</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-16 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 space-x-reverse mb-6">
+                        <div class="w-12 h-12 gold-shine rounded-lg flex items-center justify-center">
+                            <i class="fas fa-crown text-white text-xl"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-2xl font-bold">یوزین وب</h4>
+                            <p class="text-yellow-400 text-sm">طراح سایت شیراز</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        بهترین طراح سایت در شیراز با ۳ سال تجربه طلایی، کدنویسی دستی و طراحی اختصاصی
+                    </p>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="https://instagram.com/yuzinweb" class="text-gray-400 hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="tel:09385835337" class="text-gray-400 hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-telegram text-2xl"></i>
+                        </a>
+                        <a href="tel:09385835337" class="text-gray-400 hover:text-yellow-400 transition-colors">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                        
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">خدمات طراح سایت</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition-colors">طراحی فروشگاه اینترنتی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">طراحی سایت شرکتی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">طراحی سایت شخصی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">بازسازی سایت</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">سئو سایت</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">پشتیبانی سایت</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">لینک‌های مفید</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="about.html" class="hover:text-white transition-colors">درباره یوزین وب</a></li>
+                        <li><a href="portfolio.html" class="hover:text-white transition-colors">نمونه کارها</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">پکیج‌های طراحی</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition-colors">تماس با ما</a></li>
+                        <li><a href="blog.html" class="hover:text-white transition-colors">وبلاگ</a></li>
+                        <li><a href="fag.html" class="hover:text-white transition-colors">سوالات متداول</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">اطلاعات تماس</h5>
+                    <div class="space-y-4 text-gray-400">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-phone text-yellow-400"></i>
+                            <span>۰۹۳۸-۵۸۳-۵۳۳۷</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fab fa-whatsapp text-green-400"></i>
+                            <span>۰۹۳۸-۵۸۳-۵۳۳۷</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-envelope text-blue-400"></i>
+                            <span>info@yousinweb.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-map-marker-alt text-red-400"></i>
+                            <span>شیراز، کارخانه نوآوری</span>
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6 p-4 bg-gray-800 rounded-lg">
+                        <h6 class="font-bold text-yellow-400 mb-2">ساعات کاری</h6>
+                        <p class="text-sm text-gray-400">شنبه تا چهارشنبه: ۹ صبح تا ۶ عصر</p>
+                        <p class="text-sm text-gray-400">پنج‌شنبه: ۹ صبح تا ۱ ظهر</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 items-center">
+                    <div class="text-gray-400 text-center md:text-right">
+                        <p>&copy; ۱۴۰۲ یوزین وب - طراح سایت شیراز. تمامی حقوق محفوظ است.</p>
+                    </div>
+                    <div class="text-center md:text-left">
+                        <div class="flex justify-center md:justify-start space-x-4 space-x-reverse text-sm text-gray-400">
+                            <a href="#" class="hover:text-white transition-colors">حریم خصوصی</a>
+                            <a href="#" class="hover:text-white transition-colors">شرایط استفاده</a>
+                            <a href="#" class="hover:text-white transition-colors">نقشه سایت</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 left-6 bg-gradient-to-r from-blue-600 to-purple-600 hover:from-blue-700 hover:to-purple-700 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 opacity-0 invisible" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up text-xl"></i>
+    </button>
+
+    <script>
+        // Smooth Scroll to Section
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Back to Top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Show/Hide Back to Top Button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // Add fade-in animation to elements on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('fade-in');
+                }
+            });
+        }, observerOptions);
+
+        // Observe service cards
+        document.querySelectorAll('.service-card').forEach(card => {
+            observer.observe(card);
+        });
+
+        // Add smooth animations on page load
+        window.addEventListener('load', function() {
+            document.querySelectorAll('.fade-in').forEach((el, index) => {
+                setTimeout(() => {
+                    el.style.animationDelay = `${index * 0.1}s`;
+                }, 100);
+            });
+        });
+
+        // Mobile menu toggle (if needed)
+        function toggleMobileMenu() {
+            // Mobile menu functionality can be added here
+        }
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96d8ab68a45befa7',t:'MTc1NDkyNTEyOS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

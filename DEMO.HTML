@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>هدر سایت</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .glass-header {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.1);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover {
+            color: #3b82f6;
+            transform: translateY(-2px);
+        }
+        
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 2px;
+            bottom: -5px;
+            right: 50%;
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            transition: all 0.3s ease;
+        }
+        
+        .nav-link:hover::after {
+            width: 100%;
+            right: 0;
+        }
+        
+        .consultation-btn {
+            background: linear-gradient(135deg, #10b981, #059669);
+            box-shadow: 0 4px 15px rgba(16, 185, 129, 0.3);
+            transition: all 0.3s ease;
+        }
+        
+        .consultation-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(16, 185, 129, 0.4);
+            background: linear-gradient(135deg, #059669, #047857);
+        }
+        
+        .logo-container {
+            transition: transform 0.3s ease;
+        }
+        
+        .logo-container:hover {
+            transform: scale(1.05);
+        }
+        
+        .mobile-menu {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            background: rgba(255, 255, 255, 0.15);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 15px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Glass Header -->
+    <header class="glass-header fixed top-0 left-0 right-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <!-- Logo -->
+                <div class="logo-container">
+                    <img src="images/yuzinweb.png" alt="یوزین وب" class="h-16 w-auto">
+                </div>
+                
+                <!-- Desktop Navigation -->
+                <nav class="hidden lg:flex items-center space-x-8 space-x-reverse">
+                    <a href="index.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">خانه</a>
+                    <a href="services.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">خدمات</a>
+                    <a href="portfolio.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">نمونه کارها</a>
+                    <a href="blog.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">وبلاگ</a>
+                    <a href="faq.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">سوالات متداول</a>
+                    <a href="about.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">درباره ما</a>
+                    <a href="contact.html" class="nav-link text-gray-800 hover:text-blue-600 font-medium px-3 py-2">تماس با ما</a>
+                </nav>
+                
+                <!-- Consultation Button -->
+                <div class="hidden lg:block">
+                    <a href="tel:09385835337" class="consultation-btn text-white px-6 py-3 rounded-full font-semibold inline-flex items-center space-x-2 space-x-reverse">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                        <span>مشاوره رایگان</span>
+                    </a>
+                </div>
+                
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="lg:hidden text-gray-800 hover:text-blue-600 transition-colors">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="mobile-menu lg:hidden mt-4 p-4 rounded-2xl hidden">
+                <nav class="flex flex-col space-y-3">
+                    <a href="index.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">خانه</a>
+                    <a href="services.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">خدمات</a>
+                    <a href="portfolio.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">نمونه کارها</a>
+                    <a href="blog.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">وبلاگ</a>
+                    <a href="faq.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">سوالات متداول</a>
+                    <a href="about.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">درباره ما</a>
+                    <a href="contact.html" class="text-gray-800 hover:text-blue-600 font-medium py-2 px-3 rounded-lg hover:bg-white/20 transition-all">تماس با ما</a>
+                    <a href="tel:09385835337" class="consultation-btn text-white px-4 py-3 rounded-full font-semibold inline-flex items-center justify-center space-x-2 space-x-reverse mt-3">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"/>
+                        </svg>
+                        <span>مشاوره رایگان</span>
+                    </a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        document.addEventListener('click', (e) => {
+            if (!mobileMenuBtn.contains(e.target) && !mobileMenu.contains(e.target)) {
+                mobileMenu.classList.add('hidden');
+            }
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,683 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>خدمات یوزین وب - طراحی سایت در شیراز</title>
+    <meta name="description" content="خدمات طراحی سایت، فروشگاه آنلاین و سئو در شیراز. پکیج‌های متنوع با امکان پرداخت اقساطی">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800;900&display=swap');
+        
+        * {
+            font-family: 'Vazirmatn', sans-serif;
+        }
+        
+        .gradient-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .gradient-gold {
+            background: linear-gradient(135deg, #f7971e 0%, #ffd200 100%);
+        }
+        
+        .gradient-diamond {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 50%, #f093fb 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.15);
+        }
+        
+        .highlight {
+            background: linear-gradient(120deg, #a8edea 0%, #fed6e3 100%);
+            padding: 2px 8px;
+            border-radius: 8px;
+        }
+        
+        .popular-badge {
+            position: absolute;
+            top: -10px;
+            right: 20px;
+            background: linear-gradient(45deg, #ff6b6b, #ee5a24);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(238, 90, 36, 0.4);
+        }
+
+        .mobile-menu {
+    transform: translateX(100%);
+    transition: transform 0.3s ease-in-out;
+}
+.mobile-menu.open {
+    transform: translateX(0);
+}
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Header -->
+     <!-- هدر ساده -->
+   <!-- Header -->
+   <header class="bg-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+            <!-- Logo -->
+            <div class="flex-shrink-0">
+                <a href="index.html" class="flex items-center">
+                    <img src="images/yuzinweb.png" alt="یوزین وب" class="h-10 w-auto">
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="hidden md:flex items-center space-x-reverse space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">خانه</a>
+                <a href="services.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">خدمات</a>
+                <a href="portfolio.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">نمونه کارها</a>
+                <a href="blog.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">وبلاگ</a>
+                <a href="faq.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">سوالات متداول</a>
+                <a href="about.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">درباره ما</a>
+                <a href="contact.html" class="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200">تماس با ما</a>
+            </nav>
+
+            <!-- CTA Button & Mobile Menu Button -->
+            <div class="flex items-center space-x-reverse space-x-4">
+                <!-- CTA Button -->
+                <a href="contact.html" class="hidden md:inline-flex bg-blue-600 hover:bg-blue-700 text-white px-6 py-2 rounded-lg font-medium transition-colors duration-200 shadow-md hover:shadow-lg">
+                    مشاوره رایگان
+                </a>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-button" class="md:hidden hamburger flex flex-col justify-center items-center w-8 h-8 space-y-1">
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                    <span class="block w-6 h-0.5 bg-gray-600"></span>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu md:hidden fixed top-0 right-0 w-80 h-full bg-white shadow-2xl z-50">
+        <div class="p-6">
+            <!-- Mobile Menu Header -->
+            <div class="flex items-center justify-between mb-8">
+                <img src="images/yuzinweb.png" alt="یوزین وب" class="h-8 w-auto">
+                <button id="close-menu" class="text-gray-500 hover:text-gray-700">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Mobile Navigation Links -->
+            <nav class="space-y-4">
+                <a href="index.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    🏠 خانه
+                </a>
+                <a href="services.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    ⚙️ خدمات
+                </a>
+                <a href="portfolio.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    💼 نمونه کارها
+                </a>
+                <a href="blog.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    📝 وبلاگ
+                </a>
+                <a href="faq.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    ❓ سوالات متداول
+                </a>
+                <a href="about.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    👥 درباره ما
+                </a>
+                <a href="contact.html" class="block text-gray-700 hover:text-blue-600 font-medium py-3 px-4 rounded-lg hover:bg-gray-50 transition-all duration-200">
+                    📞 تماس با ما
+                </a>
+            </nav>
+
+            <!-- Mobile CTA Button -->
+            <div class="mt-8">
+                <a href="contact.html" class="block w-full bg-blue-600 hover:bg-blue-700 text-white text-center px-6 py-3 rounded-lg font-medium transition-colors duration-200 shadow-md">
+                    مشاوره رایگان
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-overlay" class="hidden md:hidden fixed inset-0 bg-black bg-opacity-50 z-40"></div>
+</header>
+
+
+
+<script>
+    // Mobile menu functionality
+    const mobileMenuButton = document.getElementById('mobile-menu-button');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileOverlay = document.getElementById('mobile-overlay');
+    const closeMenuButton = document.getElementById('close-menu');
+
+    function openMobileMenu() {
+        mobileMenu.classList.add('open');
+        mobileOverlay.classList.remove('hidden');
+        mobileMenuButton.classList.add('active');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeMobileMenu() {
+        mobileMenu.classList.remove('open');
+        mobileOverlay.classList.add('hidden');
+        mobileMenuButton.classList.remove('active');
+        document.body.style.overflow = 'auto';
+    }
+
+    mobileMenuButton.addEventListener('click', openMobileMenu);
+    closeMenuButton.addEventListener('click', closeMobileMenu);
+    mobileOverlay.addEventListener('click', closeMobileMenu);
+
+    // Close menu when clicking on a link
+    const mobileLinks = mobileMenu.querySelectorAll('a');
+    mobileLinks.forEach(link => {
+        link.addEventListener('click', closeMobileMenu);
+    });
+
+    // Close menu on escape key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeMobileMenu();
+        }
+    });
+</script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bfbe5537462f67',t:'MTc1NDY2Mzc2MC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h1 class="text-5xl font-bold text-gray-900 mb-6">خدمات ما</h1>
+                    <p class="text-xl text-gray-600 max-w-3xl mx-auto">راه‌حل‌های جامع دیجیتال برای تمام نیازهای کسب‌وکار شما</p>
+                </div>
+
+                <div class="grid lg:grid-cols-2 gap-12 mb-20">
+                    <div class="card-hover bg-white p-10 rounded-3xl shadow-xl">
+                        <div class="flex items-start space-x-6 space-x-reverse">
+                            <div class="w-20 h-20 gradient-primary rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M3 13h8V3H3v10zm0 8h8v-6H3v6zm10 0h8V11h-8v10zm0-18v6h8V3h-8z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">طراحی وب‌سایت حرفه‌ای</h3>
+                                <p class="text-gray-600 mb-6 leading-relaxed">تیم متخصص ما با بیش از ۵ سال تجربه، وب‌سایت‌هایی طراحی می‌کند که نه تنها زیبا هستند، بلکه عملکرد فوق‌العاده‌ای دارند. هر پروژه با یک کارشناس اختصاصی UI/UX همراه است.</p>
+                                <ul class="space-y-3 text-gray-700">
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+                                        <span>طراحی ریسپانسیو با تست روی ۱۰+ دستگاه</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+                                        <span>بهینه‌سازی سرعت تا ۹۵+ امتیاز گوگل</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+                                        <span>کارشناس اختصاصی UI/UX برای هر پروژه</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-blue-500 rounded-full"></span>
+                                        <span>گارانتی ۶ ماهه رفع اشکال</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white p-10 rounded-3xl shadow-xl">
+                        <div class="flex items-start space-x-6 space-x-reverse">
+                            <div class="w-20 h-20 gradient-primary rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M7 4V2C7 1.45 7.45 1 8 1H16C16.55 1 17 1.45 17 2V4H20C20.55 4 21 4.45 21 5S20.55 6 20 6H19V19C19 20.1 18.1 21 17 21H7C5.9 21 5 20.1 5 19V6H4C3.45 6 3 5.55 3 5S3.45 4 4 4H7Z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">بازسازی وبسایت های قدیمی و کند </h3>
+                                <p class="text-gray-600 mb-6 leading-relaxed">بازسازی وب‌سایت قدیمی با ظاهر مدرن و بهینه سازی کامل تا سایت شما دوباره زنده و حرفه ای بدرخشه . </p>
+                                <ul class="space-y-3 text-gray-700">
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+                                        <span>طراحی مجدد رابط کاربری با ظاهر مدرن و واکنشگرا (Responsive) </span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+                                        <span>بهینه سازی سرعت و عملکرد سایت </span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+                                        <span>سئو و بهینه سازی برای موتور های جستجو  </span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-purple-500 rounded-full"></span>
+                                        <span>بهبود امنیت و ارتقای کدنویسی</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white p-10 rounded-3xl shadow-xl">
+                        <div class="flex items-start space-x-6 space-x-reverse">
+                            <div class="w-20 h-20 gradient-primary rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M15.5 14h-.79l-.28-.27C15.41 12.59 16 11.11 16 9.5 16 5.91 13.09 3 9.5 3S3 5.91 3 9.5 5.91 16 9.5 16c1.61 0 3.09-.59 4.23-1.57l.27.28v.79l5 4.99L20.49 19l-4.99-5z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">سئو و بهینه‌سازی</h3>
+                                <p class="text-gray-600 mb-6 leading-relaxed">بهینه‌سازی برای موتورهای جستجو و افزایش رتبه</p>
+                                <ul class="space-y-3 text-gray-700">
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                                        <span>تحلیل کلمات کلیدی</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                                        <span>بهینه‌سازی محتوا</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-green-500 rounded-full"></span>
+                                        <span>گزارش‌گیری ماهانه</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card-hover bg-white p-10 rounded-3xl shadow-xl">
+                        <div class="flex items-start space-x-6 space-x-reverse">
+                            <div class="w-20 h-20 gradient-primary rounded-2xl flex items-center justify-center flex-shrink-0">
+                                <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 24 24">
+                                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+                                </svg>
+                            </div>
+                            <div>
+                                <h3 class="text-2xl font-bold text-gray-900 mb-4">برندینگ و هویت بصری</h3>
+                                <p class="text-gray-600 mb-6 leading-relaxed">کارشناس حرفه‌ای برندینگ ما با مطالعه عمیق بازار و رقبا، هویت بصری منحصربه‌فردی برای برند شما خلق می‌کند. از تحلیل روانشناسی رنگ تا طراحی کامل اکوسیستم بصری.</p>
+                                <ul class="space-y-3 text-gray-700">
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                                        <span>تحلیل بازار و رقبا توسط کارشناس</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                                        <span>طراحی لوگو با ۵ کانسپت مختلف</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                                        <span>راهنمای کامل هویت بصری ۵۰+ صفحه</span>
+                                    </li>
+                                    <li class="flex items-center space-x-3 space-x-reverse">
+                                        <span class="w-2 h-2 bg-yellow-500 rounded-full"></span>
+                                        <span>طراحی کارت ویزیت، سربرگ و مهر</span>
+                                    </li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- پکیج‌های قیمتی -->
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">پکیج‌های قیمتی</h2>
+                    <p class="text-xl text-gray-600">بسته‌های متنوع با امکان پرداخت اقساطی</p>
+                </div>
+
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-6">
+                    <!-- پایه -->
+                    <div class="card-hover bg-white p-6 rounded-3xl shadow-xl border border-gray-100 text-center">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">پایه</h3>
+                            <p class="text-gray-600 mb-4 text-sm">منو آنلاین کسب‌وکارهای کوچک</p>
+                            <p class="text-gray-600 mb-4 text-sm">شروع قیمت از</p>
+                            <div class="text-3xl font-bold text-gray-900 mb-1">  ۳ میلیون </div>
+                            <p class="text-gray-600 text-sm"> بدون اقساط</p>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-right text-sm">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>منو آنلاین</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>طراحی ریسپانسیو</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>QR کد منو </span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>سرعت بالا</span>
+                            </li>
+                        </ul>
+                        <a href="tel:09385835337" class="block w-full border-2 border-blue-500 text-blue-600 py-2 rounded-xl font-bold text-sm hover:bg-blue-500 hover:text-white transition-all text-center">
+                            سفارش پکیج
+                        </a>
+                    </div>
+
+                    <!-- برنزی -->
+                    <div class="card-hover bg-white p-6 rounded-3xl shadow-xl border border-gray-100 text-center">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">برنزی</h3>
+                            <p class="text-gray-600 mb-4 text-sm">فروشگاه کوچک</p>
+                            <p class="text-gray-600 mb-4 text-sm">شروع قیمت از</p>
+                            <div class="text-3xl font-bold text-gray-900 mb-1">۸ میلیون</div>
+                            <p class="text-gray-600 text-sm">اقساط ۲ ماهه</p>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-right text-sm">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>فروشگاه آنلاین</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>درگاه پرداخت</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پنل مدیریت</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پشتیبانی ۳ ماهه</span>
+                            </li>
+                        </ul>
+                        <a href="tel:09385835337" class="block w-full border-2 border-orange-500 text-orange-600 py-2 rounded-xl font-bold text-sm hover:bg-orange-500 hover:text-white transition-all text-center">
+                            سفارش پکیج
+                        </a>
+                    </div>
+
+                    <!-- نقره‌ای -->
+                    <div class="card-hover bg-white p-6 rounded-3xl shadow-xl border-2 border-blue-500 text-center relative">
+                        <div class="popular-badge">محبوب</div>
+                        <div class="mb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">نقره‌ای</h3>
+                            <p class="text-gray-600 mb-4 text-sm">کسب‌وکارهای متوسط</p>
+                            <p class="text-gray-600 mb-4 text-sm">شروع قیمت از</p>
+                            <div class="text-3xl font-bold text-gray-900 mb-1">۱۲ میلیون</div>
+                            <p class="text-gray-600 text-sm">اقساط ۲ ماهه</p>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-right text-sm">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>طراحی اختصاصی</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>سئو</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پنل پیشرفته</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پشتیبانی ۳ ماهه</span>
+                            </li>
+                        </ul>
+                        <a href="tel:09385835337" class="block w-full gradient-primary text-white py-2 rounded-xl font-bold text-sm hover:shadow-lg transition-all text-center">
+                            سفارش پکیج
+                        </a>
+                    </div>
+
+                    <!-- طلایی -->
+                    <div class="card-hover bg-white p-6 rounded-3xl shadow-xl border border-gray-100 text-center">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">طلایی</h3>
+                            <p class="text-gray-600 mb-4 text-sm">کسب‌وکارهای بزرگ</p>
+                            <p class="text-gray-600 mb-4 text-sm">شروع قیمت از</p>
+                            <div class="text-3xl font-bold text-gray-900 mb-1">۲۵ میلیون</div>
+                            <p class="text-gray-600 text-sm">اقساط ۴ ماهه</p>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-right text-sm">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>طراحی کاملاً اختصاصی</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>سئو پیشرفته</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>برندینگ</span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پشتیبانی ۶ ماهه</span>
+                            </li>
+                        </ul>
+                        <a href="tel:09385835337" class="block w-full border-2 border-yellow-500 text-yellow-600 py-2 rounded-xl font-bold text-sm hover:bg-yellow-500 hover:text-white transition-all text-center">
+                            سفارش پکیج
+                        </a>
+                    </div>
+
+                    <!-- الماس -->
+                    <div class="card-hover bg-white p-6 rounded-3xl shadow-xl border border-gray-100 text-center">
+                        <div class="mb-6">
+                            <h3 class="text-xl font-bold text-gray-900 mb-2">الماس</h3>
+                            <p class="text-gray-600 mb-4 text-sm">شرکت‌های بزرگ</p>
+                            <p class="text-gray-600 mb-4 text-sm">شروع قیمت از</p>
+                            <div class="text-3xl font-bold text-gray-900 mb-1">۴۰ میلیون</div>
+                            <p class="text-gray-600 text-sm">اقساط ۶ ماهه</p>
+                        </div>
+                        <ul class="space-y-3 mb-6 text-right text-sm">
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>طراحی اپلیکیشن اختصاصی </span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>طراحی و سئو اختصاصی </span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>کارشناس اختصاصی برندینگ </span>
+                            </li>
+                            <li class="flex items-center space-x-2 space-x-reverse">
+                                <span class="text-green-500">✓</span>
+                                <span>پشتیبانی ۱ ساله</span>
+                            </li>
+                        </ul>
+                        <a href="tel:09385835337" class="block w-full border-2 border-purple-500 text-purple-600 py-2 rounded-xl font-bold text-sm hover:bg-purple-500 hover:text-white transition-all text-center">
+                            سفارش پکیج
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+                <!-- CTA Section -->
+                <section class="py-20 gradient-primary">
+                    <div class="container mx-auto px-6 text-center">
+                        <h2 class="text-4xl font-bold text-white mb-6">آماده شروع هستید؟</h2>
+                        <p class="text-xl text-white opacity-90 mb-8 max-w-2xl mx-auto">
+                            همین امروز با ما تماس بگیرید و مشاوره رایگان دریافت کنید
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                            <button onclick="showPage('contact')" class="bg-white text-blue-600 px-8 py-4 rounded-xl font-bold text-lg hover:shadow-xl transition-all">
+                                مشاوره رایگان
+                            </button>
+                            <a href="tel:09385835337" class="border-2 border-white text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-blue-600 transition-all">
+                                تماس فوری: ۰۹۳۸۵۸۳۵۳۳۷
+                            </a>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        
+   <!-- Footer روشن و جذاب -->
+   <footer class="bg-gradient-to-br from-blue-50 to-purple-50 py-16">
+    <div class="container mx-auto px-6">
+        <!-- بخش اصلی فوتر -->
+        <div class="grid md:grid-cols-4 gap-8 mb-12">
+            <!-- لوگو و معرفی -->
+            <div class="md:col-span-2">
+                <div class="flex items-center space-x-4 space-x-reverse mb-6">
+                    <div class="w-16 h-16 gradient-primary rounded-2xl flex items-center justify-center">
+                        <span class="text-white font-bold text-2xl">یو</span>
+                    </div>
+                    <div>
+                        <h3 class="text-3xl font-bold text-gray-900">یوزین وب</h3>
+                        <p class="text-gray-600 text-lg">طراحی سایت در شیراز</p>
+                    </div>
+                </div>
+                <p class="text-gray-700 leading-relaxed text-lg mb-6">
+                    با چندین سال تجربه در طراحی و توسعه وب‌سایت، یوزین وب بهترین خدمات دیجیتال را در شیراز ارائه می‌دهد. ما با عشق و دقت، رویاهای دیجیتال شما را به واقعیت تبدیل می‌کنیم.
+                </p>
+                <!-- شبکه‌های اجتماعی -->
+                <div class="flex space-x-4 space-x-reverse">
+                    <a href="https://instagram.com/yuzinweb" target="_blank" class="w-12 h-12 bg-gradient-to-br from-pink-400 to-purple-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                        </svg>
+                    </a>
+                    <a href="tel:09385835337" class="w-12 h-12 bg-gradient-to-br from-green-400 to-blue-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                        </svg>
+                    </a>
+                    <a href="mailto:info@yuzinweb.com" class="w-12 h-12 bg-gradient-to-br from-blue-400 to-purple-600 rounded-xl flex items-center justify-center text-white hover:shadow-lg transition-all">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- خدمات -->
+            <div>
+                <h4 class="text-xl font-bold text-gray-900 mb-6">خدمات ما</h4>
+                <ul class="space-y-3">
+                    <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                        <span class="w-2 h-2 bg-blue-600 rounded-full"></span>
+                        <span>طراحی وب‌سایت</span>
+                    </a></li>
+                    <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                        <span class="w-2 h-2 bg-green-600 rounded-full"></span>
+                        <span>فروشگاه آنلاین</span>
+                    </a></li>
+                    <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                        <span class="w-2 h-2 bg-purple-600 rounded-full"></span>
+                        <span>سئو و بهینه‌سازی</span>
+                    </a></li>
+                    <li><a href="#" class="text-gray-700 hover:text-blue-600 transition-colors flex items-center space-x-2 space-x-reverse">
+                        <span class="w-2 h-2 bg-orange-600 rounded-full"></span>
+                        <span>پشتیبانی و نگهداری</span>
+                    </a></li>
+                </ul>
+            </div>
+
+            <!-- تماس سریع -->
+            <div>
+                <h4 class="text-xl font-bold text-gray-900 mb-6">تماس سریع</h4>
+                <div class="space-y-4">
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-5 h-5 text-green-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-600">تماس مستقیم</p>
+                            <a href="tel:09385835337" class="text-gray-900 font-bold hover:text-blue-600 transition-colors">۰۹۳۸-۵۸۳-۵۳۳۷</a>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-5 h-5 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-600">آدرس دفتر</p>
+                            <p class="text-gray-900 font-medium">شیراز،  آزادگان </p>
+                        </div>
+                    </div>
+                    <div class="flex items-center space-x-3 space-x-reverse">
+                        <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center">
+                            <svg class="w-5 h-5 text-purple-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                            </svg>
+                        </div>
+                        <div>
+                            <p class="text-sm text-gray-600">ساعات کاری</p>
+                            <p class="text-gray-900 font-medium">شنبه تا پنج‌شنبه ۹-۱۸</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- خط جداکننده -->
+        <div class="border-t border-gray-200 pt-8">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 mb-4 md:mb-0">
+                    &copy; ۱۴۰۳ یوزین وب. تمامی حقوق محفوظ است.
+                </p>
+                <div class="flex space-x-6 space-x-reverse text-sm">
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">حریم خصوصی</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">شرایط استفاده</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600 transition-colors">سیاست کوکی</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- پیام انگیزشی -->
+        <div class="text-center mt-8 p-6 bg-white rounded-2xl shadow-lg">
+            <p class="text-gray-700 text-lg">
+                <span class="text-2xl">💡</span>
+                <strong class="text-blue-600">ایده‌ای دارید؟</strong> 
+                ما آن را به واقعیت تبدیل می‌کنیم!
+                <a href="tel:09385835337" class="text-blue-600 font-bold hover:underline mr-2">همین الان تماس بگیرید</a>
+            </p>
+        </div>
+    </div>
+</footer>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bea5dfb2c923b2',t:'MTc1NDY1MjI3Mi4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script>
+<script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const menuButton = document.getElementById("mobile-menu-button");
+        const closeMenuButton = document.getElementById("close-menu");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const overlay = document.getElementById("mobile-overlay");
+    
+        // باز کردن منو
+        menuButton.addEventListener("click", function () {
+            mobileMenu.classList.add("open");
+            overlay.classList.remove("hidden");
+        });
+    
+        // بستن منو با دکمه X
+        closeMenuButton.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
+            overlay.classList.add("hidden");
+        });
+    
+        // بستن منو با کلیک روی بک‌گراند تاریک
+        overlay.addEventListener("click", function () {
+            mobileMenu.classList.remove("open");
+            overlay.classList.add("hidden");
+        });
+    });
+    </script>
+    </body>
+</html>

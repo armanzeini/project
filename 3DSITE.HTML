@@ -1,0 +1,1030 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>طراح سایت سه بعدی در شیراز | یوزین وب - بهترین طراح وبسایت سه بعدی شیراز</title>
+    <meta name="description" content="طراح سایت سه بعدی حرفه‌ای در شیراز | یوزین وب متخصص طراحی وبسایت سه بعدی با انیمیشن‌های مدرن و تجربه کاربری منحصر به فرد. سایت سه بعدی شما را با کیفیت بالا طراحی می‌کنیم">
+    <meta name="keywords" content="طراح سایت سه بعدی شیراز, طراحی سایت سه بعدی, وبسایت سه بعدی, طراح سایت 3D شیراز, یوزین وب, انیمیشن سه بعدی وب, طراحی مدرن سایت, سایت سه بعدی تعاملی">
+    <meta name="author" content="یوزین وب - طراح سایت سه بعدی شیراز">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="طراح سایت سه بعدی در شیراز | یوزین وب">
+    <meta property="og:description" content="متخصص طراحی سایت سه بعدی در شیراز با انیمیشن‌های مدرن و تجربه کاربری فوق‌العاده">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yousinweb.com/3d-website-design">
+    
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebDesignService",
+        "name": "یوزین وب - طراح سایت سه بعدی شیراز",
+        "description": "متخصص طراحی سایت سه بعدی در شیراز",
+        "url": "https://yousinweb.com",
+        "telephone": "+98-71-32123456",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "شیراز",
+            "addressCountry": "ایران"
+        },
+        "areaServed": "شیراز",
+        "serviceType": "طراحی سایت سه بعدی"
+    }
+    </script>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'vazir': ['Vazir', 'sans-serif']
+                    },
+                    colors: {
+                        'primary': '#1e40af',
+                        'secondary': '#7c3aed',
+                        'accent': '#059669',
+                        'gold': '#f59e0b',
+                        'neon': '#00ffff',
+                        'purple-neon': '#bf00ff'
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Vazir:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { 
+            font-family: 'Vazir', sans-serif; 
+            background: linear-gradient(135deg, #0f0f23 0%, #1a1a2e 50%, #16213e 100%);
+            min-height: 100vh;
+        }
+        
+        /* Glass Header */
+        .glass-header {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+        }
+        
+        /* 3D Effects */
+        .card-3d {
+            transform-style: preserve-3d;
+            transition: all 0.6s cubic-bezier(0.23, 1, 0.320, 1);
+        }
+        .card-3d:hover {
+            transform: rotateY(10deg) rotateX(10deg) translateZ(20px);
+        }
+        
+        .floating-3d {
+            animation: floating3d 6s ease-in-out infinite;
+        }
+        @keyframes floating3d {
+            0%, 100% { transform: translateY(0px) rotateY(0deg); }
+            33% { transform: translateY(-20px) rotateY(120deg); }
+            66% { transform: translateY(-10px) rotateY(240deg); }
+        }
+        
+        .neon-glow {
+            box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff, 0 0 60px #00ffff;
+            animation: neonPulse 2s ease-in-out infinite alternate;
+        }
+        @keyframes neonPulse {
+            from { box-shadow: 0 0 20px #00ffff, 0 0 40px #00ffff, 0 0 60px #00ffff; }
+            to { box-shadow: 0 0 10px #00ffff, 0 0 20px #00ffff, 0 0 30px #00ffff; }
+        }
+        
+        .text-3d {
+            text-shadow: 
+                0 1px 0 #ccc,
+                0 2px 0 #c9c9c9,
+                0 3px 0 #bbb,
+                0 4px 0 #b9b9b9,
+                0 5px 0 #aaa,
+                0 6px 1px rgba(0,0,0,.1),
+                0 0 5px rgba(0,0,0,.1),
+                0 1px 3px rgba(0,0,0,.3),
+                0 3px 5px rgba(0,0,0,.2),
+                0 5px 10px rgba(0,0,0,.25);
+        }
+        
+        .gradient-3d {
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 4s ease infinite;
+        }
+        @keyframes gradientShift {
+            0%, 100% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+        }
+        
+        .cube-animation {
+            animation: rotateCube 10s linear infinite;
+        }
+        @keyframes rotateCube {
+            0% { transform: rotateX(0deg) rotateY(0deg); }
+            100% { transform: rotateX(360deg) rotateY(360deg); }
+        }
+        
+        .parallax-bg {
+            background-attachment: fixed;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        
+        .hologram-effect {
+            background: linear-gradient(45deg, transparent 30%, rgba(0, 255, 255, 0.1) 50%, transparent 70%);
+            background-size: 200% 200%;
+            animation: hologram 3s linear infinite;
+        }
+        @keyframes hologram {
+            0% { background-position: -200% -200%; }
+            100% { background-position: 200% 200%; }
+        }
+        
+        .fade-in-3d {
+            opacity: 0;
+            transform: translateZ(-100px) rotateY(-90deg);
+            animation: fadeIn3d 1s ease forwards;
+        }
+        @keyframes fadeIn3d {
+            to {
+                opacity: 1;
+                transform: translateZ(0) rotateY(0deg);
+            }
+        }
+        
+        /* Particle Background */
+        .particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+        
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: #00ffff;
+            border-radius: 50%;
+            animation: particleFloat 20s linear infinite;
+        }
+        
+        @keyframes particleFloat {
+            0% {
+                transform: translateY(100vh) translateX(0px);
+                opacity: 0;
+            }
+            10% {
+                opacity: 1;
+            }
+            90% {
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(-100px) translateX(100px);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+<body class="text-white">
+    <!-- Particle Background -->
+    <div class="particles" id="particles"></div>
+    
+    <!-- Glass Header -->
+    <header class="glass-header fixed top-0 w-full z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-3 space-x-reverse">
+                    <img src="yuzinweb.png" alt="یوزین وب لوگو" class="w-12 h-12 rounded-lg">
+                    <div>
+                        <h1 class="text-2xl font-bold text-white">یوزین وب</h1>
+                        <p class="text-sm text-cyan-400 font-medium">طراح سایت سه بعدی</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8 space-x-reverse">
+                    <a href="#home" class="text-white hover:text-cyan-400 transition-colors font-medium">خانه</a>
+                    <a href="services.html" class="text-white hover:text-cyan-400 transition-colors font-medium">خدمات</a>
+                    <a href="#about" class="text-white hover:text-cyan-400 transition-colors font-medium">درباره ما</a>
+                    <a href="#portfolio" class="text-white hover:text-cyan-400 transition-colors font-medium">نمونه کارها</a>
+                    <a href="contact.html" class="text-white hover:text-cyan-400 transition-colors font-medium">تماس</a>
+                </nav>
+                <a href="contact.html" class="neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white px-6 py-2 rounded-full transition-all transform hover:scale-105">
+                    مشاوره رایگان
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="min-h-screen flex items-center justify-center px-4 pt-20 relative overflow-hidden">
+        <div class="container mx-auto text-center relative z-10">
+            <div class="floating-3d mb-8">
+                <div class="w-32 h-32 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                    <i class="fas fa-cube text-5xl text-white cube-animation"></i>
+                </div>
+            </div>
+            
+            <h2 class="text-4xl md:text-8xl font-bold mb-6 fade-in-3d text-3d">
+                طراح <span class="text-cyan-400">سایت سه بعدی</span> در شیراز
+            </h2>
+            <h3 class="text-2xl md:text-5xl font-bold mb-4 fade-in-3d text-purple-300" style="animation-delay: 0.3s;">
+                یوزین وب - آینده طراحی وب
+            </h3>
+            <p class="text-xl md:text-2xl mb-8 max-w-5xl mx-auto fade-in-3d opacity-90 leading-relaxed" style="animation-delay: 0.6s;">
+                <strong>طراح سایت سه بعدی حرفه‌ای در شیراز</strong> با تکنولوژی‌های مدرن<br>
+                تجربه کاربری منحصر به فرد با انیمیشن‌های سه بعدی خیره‌کننده<br>
+                <span class="text-cyan-400 font-bold">WebGL + Three.js + انیمیشن‌های تعاملی</span>
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 md:space-x-reverse fade-in-3d" style="animation-delay: 0.9s;">
+                <a href="contact.html" class="neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white px-12 py-5 rounded-full font-bold text-xl transition-all transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-rocket ml-2"></i>
+                    شروع پروژه سه بعدی
+                </a>
+                <a href="services.html" class="border-3 border-cyan-400 text-cyan-400 px-12 py-5 rounded-full font-bold text-xl hover:bg-cyan-400 hover:text-gray-900 transition-all hologram-effect">
+                    <i class="fas fa-eye ml-2"></i>
+                    مشاهده نمونه کارها
+                </a>
+            </div>
+            
+            <!-- 3D Stats -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-4xl mx-auto">
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-4xl font-bold text-cyan-400">۵۰+</div>
+                    <div class="text-sm opacity-90">سایت سه بعدی</div>
+                </div>
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-4xl font-bold text-purple-400">۱۰۰%</div>
+                    <div class="text-sm opacity-90">تجربه منحصر به فرد</div>
+                </div>
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-4xl font-bold text-pink-400">WebGL</div>
+                    <div class="text-sm opacity-90">تکنولوژی مدرن</div>
+                </div>
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-4xl font-bold text-yellow-400">۳D</div>
+                    <div class="text-sm opacity-90">انیمیشن تعاملی</div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Floating 3D Elements -->
+        <div class="absolute top-20 left-10 text-cyan-400 opacity-30">
+            <i class="fas fa-cube text-6xl floating-3d" style="animation-delay: 0.5s;"></i>
+        </div>
+        <div class="absolute bottom-20 right-10 text-purple-400 opacity-30">
+            <i class="fas fa-gem text-5xl floating-3d" style="animation-delay: 1s;"></i>
+        </div>
+        <div class="absolute top-1/2 left-20 text-pink-400 opacity-20">
+            <i class="fas fa-shapes text-4xl floating-3d" style="animation-delay: 1.5s;"></i>
+        </div>
+    </section>
+
+    <!-- What is 3D Website Section -->
+    <section class="py-20 px-4 bg-white bg-opacity-5 backdrop-blur-lg">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                    <span class="text-cyan-400">سایت سه بعدی</span> چیست؟
+                </h3>
+                <p class="text-xl text-gray-300 max-w-4xl mx-auto leading-relaxed">
+                    سایت سه بعدی نسل جدیدی از وبسایت‌ها است که با استفاده از تکنولوژی‌های پیشرفته مانند WebGL، Three.js و CSS3D، 
+                    تجربه‌ای فراتر از صفحات دوبعدی معمولی ارائه می‌دهد.
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-20">
+                <div>
+                    <h4 class="text-3xl font-bold text-white mb-8">
+                        ویژگی‌های منحصر به فرد <span class="text-cyan-400">سایت سه بعدی</span>
+                    </h4>
+                    <div class="space-y-6">
+                        <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-12 h-12 neon-glow rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-cube text-cyan-400 text-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold text-white mb-2">انیمیشن‌های سه بعدی تعاملی</h5>
+                                    <p class="text-gray-300">
+                                        اجسام سه بعدی که با حرکت ماوس و اسکرول کاربر تعامل می‌کنند و تجربه‌ای جادویی خلق می‌کنند.
+                                        این انیمیشن‌ها باعث می‌شوند کاربران بیشتر در سایت شما درگیر شوند.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-12 h-12 neon-glow rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-eye text-purple-400 text-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold text-white mb-2">تجربه کاربری غوطه‌ور</h5>
+                                    <p class="text-gray-300">
+                                        کاربران احساس می‌کنند داخل یک دنیای مجازی قرار دارند. این تجربه باعث افزایش زمان حضور 
+                                        و کاهش نرخ خروج از سایت می‌شود.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6">
+                            <div class="flex items-start space-x-4 space-x-reverse">
+                                <div class="w-12 h-12 neon-glow rounded-full flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-magic text-pink-400 text-lg"></i>
+                                </div>
+                                <div>
+                                    <h5 class="text-xl font-bold text-white mb-2">جلوه‌های بصری خیره‌کننده</h5>
+                                    <p class="text-gray-300">
+                                        استفاده از نور، سایه، بازتاب و مواد مختلف برای خلق جلوه‌های بصری که در سایت‌های معمولی 
+                                        غیرممکن است.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-3d bg-gradient-to-br from-cyan-500 to-purple-600 bg-opacity-20 backdrop-blur-lg rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-24 h-24 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                            <i class="fas fa-gem text-4xl text-white floating-3d"></i>
+                        </div>
+                        <h5 class="text-3xl font-bold text-white">مزایای سایت سه بعدی</h5>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-center p-4 bg-white bg-opacity-10 rounded-lg">
+                            <span class="font-medium text-white">تجربه کاربری منحصر به فرد</span>
+                            <span class="text-cyan-400 font-bold">✓</span>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white bg-opacity-10 rounded-lg">
+                            <span class="font-medium text-white">افزایش زمان حضور کاربر</span>
+                            <span class="text-cyan-400 font-bold">✓</span>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white bg-opacity-10 rounded-lg">
+                            <span class="font-medium text-white">تمایز از رقبا</span>
+                            <span class="text-cyan-400 font-bold">✓</span>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white bg-opacity-10 rounded-lg">
+                            <span class="font-medium text-white">افزایش نرخ تبدیل</span>
+                            <span class="text-cyan-400 font-bold">✓</span>
+                        </div>
+                        
+                        <div class="flex justify-between items-center p-4 bg-white bg-opacity-10 rounded-lg">
+                            <span class="font-medium text-white">برند قدرتمند</span>
+                            <span class="text-cyan-400 font-bold">✓</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                    تکنولوژی‌های <span class="text-purple-400">سایت سه بعدی</span>
+                </h3>
+                <p class="text-xl text-gray-300 max-w-4xl mx-auto">
+                    یوزین وب از پیشرفته‌ترین تکنولوژی‌های موجود برای ساخت سایت‌های سه بعدی استفاده می‌کند
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-code text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">WebGL</h4>
+                    <p class="text-gray-300 mb-6">
+                        تکنولوژی پیشرفته رندر سه بعدی در مرورگر که امکان نمایش گرافیک‌های پیچیده و 
+                        انیمیشن‌های روان را فراهم می‌کند.
+                    </p>
+                    <div class="text-cyan-400 font-bold">استاندارد وب مدرن</div>
+                </div>
+
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-cube text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">Three.js</h4>
+                    <p class="text-gray-300 mb-6">
+                        کتابخانه قدرتمند جاوااسکریپت برای ساخت صحنه‌های سه بعدی پیچیده، 
+                        مدل‌های سه بعدی و انیمیشن‌های تعاملی.
+                    </p>
+                    <div class="text-purple-400 font-bold">محبوب‌ترین فریمورک 3D</div>
+                </div>
+
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-layer-group text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">CSS 3D</h4>
+                    <p class="text-gray-300 mb-6">
+                        استفاده از ترنسفورم‌های سه بعدی CSS برای ایجاد جلوه‌های بصری جذاب 
+                        و انیمیشن‌های سبک و سریع.
+                    </p>
+                    <div class="text-pink-400 font-bold">عملکرد بهینه</div>
+                </div>
+
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-vr-cardboard text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">WebXR</h4>
+                    <p class="text-gray-300 mb-6">
+                        پشتیبانی از واقعیت مجازی و واقعیت افزوده در مرورگر برای تجربه‌های 
+                        غوطه‌ور و تعاملی.
+                    </p>
+                    <div class="text-yellow-400 font-bold">آینده وب</div>
+                </div>
+
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-bolt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">GSAP</h4>
+                    <p class="text-gray-300 mb-6">
+                        کتابخانه انیمیشن حرفه‌ای برای ساخت انیمیشن‌های پیچیده و روان 
+                        با کنترل دقیق بر زمان‌بندی.
+                    </p>
+                    <div class="text-green-400 font-bold">انیمیشن حرفه‌ای</div>
+                </div>
+
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-8 text-center">
+                    <div class="w-20 h-20 neon-glow rounded-full flex items-center justify-center mx-auto mb-6 gradient-3d">
+                        <i class="fas fa-mobile-alt text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">Responsive 3D</h4>
+                    <p class="text-gray-300 mb-6">
+                        بهینه‌سازی سایت‌های سه بعدی برای تمام دستگاه‌ها از موبایل تا دسکتاپ 
+                        با حفظ کیفیت و عملکرد.
+                    </p>
+                    <div class="text-orange-400 font-bold">سازگار با همه دستگاه‌ها</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Services Section -->
+    <section class="py-20 px-4 bg-white bg-opacity-5 backdrop-blur-lg">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                    خدمات <span class="text-cyan-400">طراحی سایت سه بعدی</span>
+                </h3>
+                <p class="text-xl text-gray-300 max-w-4xl mx-auto">
+                    یوزین وب طیف کاملی از خدمات طراحی سایت سه بعدی را در شیراز ارائه می‌دهد
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+                <div class="card-3d bg-gradient-to-br from-cyan-500 to-blue-600 bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 border border-cyan-400 border-opacity-30">
+                    <div class="w-16 h-16 neon-glow rounded-xl flex items-center justify-center mb-6 gradient-3d">
+                        <i class="fas fa-shopping-cart text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">فروشگاه سه بعدی</h4>
+                    <p class="text-gray-300 mb-6">
+                        فروشگاه اینترنتی با نمایش سه بعدی محصولات، امکان چرخاندن و بررسی دقیق کالاها، 
+                        تجربه خرید مجازی و تعاملی منحصر به فرد.
+                    </p>
+                    <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-cyan-400 ml-2"></i>نمایش ۳۶۰ درجه محصولات</li>
+                        <li><i class="fas fa-check text-cyan-400 ml-2"></i>واقعیت افزوده محصولات</li>
+                        <li><i class="fas fa-check text-cyan-400 ml-2"></i>انیمیشن‌های تعاملی</li>
+                        <li><i class="fas fa-check text-cyan-400 ml-2"></i>تجربه خرید غوطه‌ور</li>
+                    </ul>
+                    <div class="text-center">
+                        <span class="text-2xl font-bold text-cyan-400">از ۱۵ میلیون تومان</span>
+                    </div>
+                </div>
+
+                <div class="card-3d bg-gradient-to-br from-purple-500 to-pink-600 bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 border border-purple-400 border-opacity-30">
+                    <div class="w-16 h-16 neon-glow rounded-xl flex items-center justify-center mb-6 gradient-3d">
+                        <i class="fas fa-building text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">سایت شرکتی سه بعدی</h4>
+                    <p class="text-gray-300 mb-6">
+                        وبسایت شرکتی با معماری سه بعدی، تور مجازی دفاتر، نمایش خدمات با انیمیشن 
+                        و ایجاد تجربه‌ای فراموش‌نشدنی برای بازدیدکنندگان.
+                    </p>
+                    <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-purple-400 ml-2"></i>تور مجازی ۳D</li>
+                        <li><i class="fas fa-check text-purple-400 ml-2"></i>نمایش خدمات تعاملی</li>
+                        <li><i class="fas fa-check text-purple-400 ml-2"></i>انیمیشن‌های حرفه‌ای</li>
+                        <li><i class="fas fa-check text-purple-400 ml-2"></i>برندینگ قدرتمند</li>
+                    </ul>
+                    <div class="text-center">
+                        <span class="text-2xl font-bold text-purple-400">از ۱۰ میلیون تومان</span>
+                    </div>
+                </div>
+
+                <div class="card-3d bg-gradient-to-br from-pink-500 to-red-600 bg-opacity-20 backdrop-blur-lg rounded-2xl p-8 border border-pink-400 border-opacity-30">
+                    <div class="w-16 h-16 neon-glow rounded-xl flex items-center justify-center mb-6 gradient-3d">
+                        <i class="fas fa-palette text-2xl text-white"></i>
+                    </div>
+                    <h4 class="text-2xl font-bold text-white mb-4">پرتفولیو سه بعدی</h4>
+                    <p class="text-gray-300 mb-6">
+                        نمایش آثار هنری، معماری یا طراحی در فضای سه بعدی با امکان بازدید مجازی 
+                        و تعامل کامل با نمونه کارها.
+                    </p>
+                    <ul class="text-sm text-gray-300 space-y-2 mb-6">
+                        <li><i class="fas fa-check text-pink-400 ml-2"></i>گالری سه بعدی</li>
+                        <li><i class="fas fa-check text-pink-400 ml-2"></i>نمایش تعاملی آثار</li>
+                        <li><i class="fas fa-check text-pink-400 ml-2"></i>انیمیشن‌های هنری</li>
+                        <li><i class="fas fa-check text-pink-400 ml-2"></i>تجربه غوطه‌ور</li>
+                    </ul>
+                    <div class="text-center">
+                        <span class="text-2xl font-bold text-pink-400">از ۷ میلیون تومان</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center">
+                <a href="services.html" class="inline-block neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white px-12 py-4 rounded-full font-bold text-xl transition-all transform hover:scale-105 shadow-xl">
+                    <i class="fas fa-arrow-left ml-2"></i>
+                    مشاهده تمام خدمات سه بعدی
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose 3D Section -->
+    <section class="py-20 px-4">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                    چرا <span class="text-yellow-400">سایت سه بعدی</span> انتخاب کنید؟
+                </h3>
+                <p class="text-xl text-gray-300 max-w-4xl mx-auto">
+                    در عصر دیجیتال، تمایز از رقبا و ایجاد تجربه منحصر به فرد برای کاربران ضروری است
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+                <div class="card-3d bg-gradient-to-br from-red-500 to-orange-600 bg-opacity-20 backdrop-blur-lg rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 bg-red-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-times text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-red-400">سایت‌های معمولی دوبعدی</h4>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">تجربه کاربری یکنواخت</h5>
+                                <p class="text-gray-300 text-sm">کاربران سریع از سایت خارج می‌شوند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">عدم تمایز از رقبا</h5>
+                                <p class="text-gray-300 text-sm">همه سایت‌ها شبیه به هم هستند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">نرخ تبدیل پایین</h5>
+                                <p class="text-gray-300 text-sm">کاربران کمتر اقدام به خرید می‌کنند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-exclamation-triangle text-red-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">محدودیت در نمایش محصولات</h5>
+                                <p class="text-gray-300 text-sm">تصاویر ثابت و غیرتعاملی</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-3d bg-gradient-to-br from-green-500 to-emerald-600 bg-opacity-20 backdrop-blur-lg rounded-3xl p-8">
+                    <div class="text-center mb-8">
+                        <div class="w-20 h-20 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-check text-3xl text-white"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-green-400">سایت‌های سه بعدی یوزین وب</h4>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">تجربه کاربری غوطه‌ور</h5>
+                                <p class="text-gray-300 text-sm">کاربران ساعت‌ها در سایت می‌مانند</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">منحصر به فرد و خاص</h5>
+                                <p class="text-gray-300 text-sm">کاملاً متفاوت از تمام رقبا</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">افزایش ۳۰۰% نرخ تبدیل</h5>
+                                <p class="text-gray-300 text-sm">تجربه جذاب منجر به فروش بیشتر می‌شود</p>
+                            </div>
+                        </div>
+                        
+                        <div class="flex items-start space-x-3 space-x-reverse">
+                            <i class="fas fa-star text-green-400 mt-1"></i>
+                            <div>
+                                <h5 class="font-bold text-white">نمایش ۳۶۰ درجه محصولات</h5>
+                                <p class="text-gray-300 text-sm">کاربران محصولات را کاملاً بررسی می‌کنند</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="py-20 px-4 bg-white bg-opacity-5 backdrop-blur-lg">
+        <div class="container mx-auto">
+            <div class="text-center mb-16">
+                <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                    نمونه کارهای <span class="text-cyan-400">سایت سه بعدی</span>
+                </h3>
+                <p class="text-xl text-gray-300">
+                    نگاهی به برخی از بهترین پروژه‌های سه بعدی ما در شیراز
+                </p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl overflow-hidden border border-cyan-400 border-opacity-30">
+                    <div class="h-48 bg-gradient-to-br from-cyan-400 to-blue-600 flex items-center justify-center relative overflow-hidden">
+                        <i class="fas fa-cube text-6xl text-white opacity-50 cube-animation"></i>
+                        <div class="absolute inset-0 hologram-effect"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white mb-2">فروشگاه جواهرات سه بعدی</h4>
+                        <p class="text-gray-300 mb-4">نمایش ۳۶۰ درجه جواهرات با بازتاب نور واقعی</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-cyan-400 font-bold">افزایش ۴۰۰% فروش</span>
+                            <span class="text-purple-400">شیراز</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl overflow-hidden border border-purple-400 border-opacity-30">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-pink-600 flex items-center justify-center relative overflow-hidden">
+                        <i class="fas fa-building text-6xl text-white opacity-50 floating-3d"></i>
+                        <div class="absolute inset-0 hologram-effect"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white mb-2">شرکت معماری</h4>
+                        <p class="text-gray-300 mb-4">تور مجازی پروژه‌ها و نمایش سه بعدی طرح‌ها</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-purple-400 font-bold">۱۰۰+ پروژه جدید</span>
+                            <span class="text-cyan-400">شیراز</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl overflow-hidden border border-pink-400 border-opacity-30">
+                    <div class="h-48 bg-gradient-to-br from-pink-400 to-red-600 flex items-center justify-center relative overflow-hidden">
+                        <i class="fas fa-palette text-6xl text-white opacity-50 floating-3d"></i>
+                        <div class="absolute inset-0 hologram-effect"></div>
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-white mb-2">گالری هنری مجازی</h4>
+                        <p class="text-gray-300 mb-4">بازدید سه بعدی از آثار هنری با واقعیت مجازی</p>
+                        <div class="flex justify-between items-center">
+                            <span class="text-pink-400 font-bold">۵۰۰+ بازدیدکننده روزانه</span>
+                            <span class="text-yellow-400">شیراز</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div>
+                    <h3 class="text-4xl md:text-6xl font-bold text-white mb-6 text-3d">
+                        یوزین وب<br>
+                        <span class="text-cyan-400">پیشگام سایت سه بعدی</span> در شیراز
+                    </h3>
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        یوزین وب اولین و تنها طراح تخصصی سایت سه بعدی در شیراز است. ما با استفاده از 
+                        پیشرفته‌ترین تکنولوژی‌های موجود، تجربه‌هایی فراتر از تصور برای کاربران شما خلق می‌کنیم.
+                    </p>
+                    
+                    <div class="space-y-4 mb-8">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 neon-glow rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-cyan-400"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium">تنها طراح تخصصی سایت سه بعدی در شیراز</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 neon-glow rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-purple-400"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium">۵۰+ پروژه سه بعدی موفق</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 neon-glow rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-pink-400"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium">تسلط کامل بر WebGL و Three.js</span>
+                        </div>
+                        
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <div class="w-8 h-8 neon-glow rounded-full flex items-center justify-center">
+                                <i class="fas fa-check text-yellow-400"></i>
+                            </div>
+                            <span class="text-gray-300 font-medium">پشتیبانی تخصصی و مادام‌العمر</span>
+                        </div>
+                    </div>
+                    
+                    <a href="contact.html" class="inline-block neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white px-8 py-4 rounded-full font-bold text-lg transition-all transform hover:scale-105">
+                        شروع پروژه سه بعدی
+                    </a>
+                </div>
+                
+                <div class="text-center">
+                    <div class="card-3d bg-gradient-to-br from-cyan-500 to-purple-600 bg-opacity-20 backdrop-blur-lg rounded-3xl p-12">
+                        <div class="w-32 h-32 neon-glow rounded-full flex items-center justify-center mx-auto mb-8 gradient-3d">
+                            <i class="fas fa-trophy text-5xl text-white floating-3d"></i>
+                        </div>
+                        <h4 class="text-3xl font-bold text-white mb-8">آمار یوزین وب</h4>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-cyan-400">۵۰+</div>
+                                <div class="text-gray-300">سایت سه بعدی</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-purple-400">۱۰۰%</div>
+                                <div class="text-gray-300">رضایت مشتری</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-pink-400">۳۰۰%</div>
+                                <div class="text-gray-300">افزایش فروش</div>
+                            </div>
+                            <div class="text-center">
+                                <div class="text-4xl font-bold text-yellow-400">۲۴/۷</div>
+                                <div class="text-gray-300">پشتیبانی</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 px-4 bg-gradient-to-r from-cyan-600 via-purple-600 to-pink-600 bg-opacity-20 backdrop-blur-lg">
+        <div class="container mx-auto text-center">
+            <h3 class="text-4xl md:text-7xl font-bold mb-6 text-3d text-white">
+                آماده ورود به آینده وب هستید؟
+            </h3>
+            <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-4xl mx-auto">
+                همین حالا با یوزین وب تماس بگیرید و اولین سایت سه بعدی خود را با بهترین کیفیت و قیمت دریافت کنید
+            </p>
+            
+            <div class="flex flex-col md:flex-row justify-center items-center space-y-4 md:space-y-0 md:space-x-6 md:space-x-reverse mb-12">
+                <a href="contact.html" class="neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white px-12 py-5 rounded-full font-bold text-2xl transition-all transform hover:scale-105 shadow-2xl">
+                    <i class="fas fa-rocket ml-2"></i>
+                    شروع پروژه سه بعدی
+                </a>
+                <a href="services.html" class="border-3 border-cyan-400 text-cyan-400 px-12 py-5 rounded-full font-bold text-2xl hover:bg-cyan-400 hover:text-gray-900 transition-all hologram-effect">
+                    <i class="fas fa-eye ml-2"></i>
+                    مشاهده نمونه کارها
+                </a>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-cyan-400 mb-2">مشاوره رایگان</div>
+                    <div class="text-gray-300">تحلیل نیاز پروژه</div>
+                </div>
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-purple-400 mb-2">دمو رایگان</div>
+                    <div class="text-gray-300">نمونه سه بعدی</div>
+                </div>
+                <div class="card-3d bg-white bg-opacity-10 backdrop-blur-lg rounded-2xl p-6 text-center">
+                    <div class="text-3xl font-bold text-pink-400 mb-2">پشتیبانی مادام‌العمر</div>
+                    <div class="text-gray-300">۲۴ ساعته</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black bg-opacity-50 backdrop-blur-lg text-white py-16 px-4">
+        <div class="container mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-12">
+                <div>
+                    <div class="flex items-center space-x-3 space-x-reverse mb-6">
+                        <img src="yuzinweb.png" alt="یوزین وب لوگو" class="w-12 h-12 rounded-lg">
+                        <div>
+                            <h4 class="text-2xl font-bold">یوزین وب</h4>
+                            <p class="text-cyan-400 text-sm">طراح سایت سه بعدی</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        پیشگام طراحی سایت سه بعدی در شیراز با تکنولوژی‌های مدرن WebGL و Three.js
+                    </p>
+                    <div class="flex space-x-4 space-x-reverse">
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-instagram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-telegram text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-whatsapp text-2xl"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-cyan-400 transition-colors">
+                            <i class="fab fa-linkedin text-2xl"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">خدمات سه بعدی</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="services.html" class="hover:text-white transition-colors">فروشگاه سه بعدی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">سایت شرکتی ۳D</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">پرتفولیو سه بعدی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">گالری مجازی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">تور مجازی</a></li>
+                        <li><a href="services.html" class="hover:text-white transition-colors">واقعیت افزوده</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">تکنولوژی‌ها</h5>
+                    <ul class="space-y-3 text-gray-400">
+                        <li><a href="#" class="hover:text-white transition-colors">WebGL</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Three.js</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">CSS 3D</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">WebXR</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">GSAP</a></li>
+                        <li><a href="#" class="hover:text-white transition-colors">Blender</a></li>
+                    </ul>
+                </div>
+                
+                <div>
+                    <h5 class="font-bold mb-6 text-lg">اطلاعات تماس</h5>
+                    <div class="space-y-4 text-gray-400">
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-phone text-cyan-400"></i>
+                            <span>۰۷۱-۳۲۱۲۳۴۵۶</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fab fa-whatsapp text-green-400"></i>
+                            <span>۰۹۱۲۳۴۵۶۷۸۹</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-envelope text-purple-400"></i>
+                            <span>3d@yousinweb.com</span>
+                        </div>
+                        <div class="flex items-center space-x-3 space-x-reverse">
+                            <i class="fas fa-map-marker-alt text-pink-400"></i>
+                            <span>شیراز، خیابان زند</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-8">
+                <div class="text-center">
+                    <p class="text-gray-400">&copy; ۱۴۰۲ یوزین وب - طراح سایت سه بعدی شیراز. تمامی حقوق محفوظ است.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="fixed bottom-6 left-6 neon-glow bg-gradient-to-r from-cyan-500 to-purple-600 hover:from-cyan-600 hover:to-purple-700 text-white p-4 rounded-full shadow-2xl transition-all transform hover:scale-110 opacity-0 invisible" onclick="scrollToTop()">
+        <i class="fas fa-arrow-up text-xl"></i>
+    </button>
+
+    <script>
+        // Create particles
+        function createParticles() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 50;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.animationDelay = Math.random() * 20 + 's';
+                particle.style.animationDuration = (Math.random() * 10 + 10) + 's';
+                particlesContainer.appendChild(particle);
+            }
+        }
+
+        // Smooth Scroll
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({
+                behavior: 'smooth'
+            });
+        }
+
+        // Back to Top
+        function scrollToTop() {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        }
+
+        // Show/Hide Back to Top Button
+        window.addEventListener('scroll', function() {
+            const backToTop = document.getElementById('backToTop');
+            if (window.pageYOffset > 300) {
+                backToTop.classList.remove('opacity-0', 'invisible');
+                backToTop.classList.add('opacity-100', 'visible');
+            } else {
+                backToTop.classList.add('opacity-0', 'invisible');
+                backToTop.classList.remove('opacity-100', 'visible');
+            }
+        });
+
+        // 3D Card Effects
+        document.querySelectorAll('.card-3d').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 10;
+                const rotateY = (centerX - x) / 10;
+                
+                card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(20px)`;
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
+            });
+        });
+
+        // Initialize
+        window.addEventListener('load', function() {
+            createParticles();
+            
+            // Add fade-in animation to elements
+            document.querySelectorAll('.fade-in-3d').forEach((el, index) => {
+                setTimeout(() => {
+                    el.style.animationDelay = `${index * 0.2}s`;
+                }, 100);
+            });
+        });
+
+        // Parallax effect for floating elements
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelectorAll('.floating-3d');
+            
+            parallax.forEach(element => {
+                const speed = 0.5;
+                element.style.transform = `translateY(${scrolled * speed}px)`;
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96d8dc70563560e6',t:'MTc1NDkyNzEzNy4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
